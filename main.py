@@ -1,9 +1,5 @@
 #!/usr/bin/env python3
-"""One line to your past self before that trade: exactly one sentence, under 200 characters.
-
-The trade you're about to chase already paid the people who waited —
-be the one who waits this time.
-"""
+"""One line to your past self before that trade: a single sentence, under 200 characters."""
 
 from os import environ
 from pathlib import Path
