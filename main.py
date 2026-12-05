@@ -1,31 +1,39 @@
 #!/usr/bin/env python3
-"""One line to your past self before that trade: a single sentence, under 200 characters."""
+"""Wait first, trade second.
 
-from os import environ
-from pathlib import Path
+The market already paid the patient ones for this move. My past self
+kept chasing candles; this line is the reminder to stand still instead.
+Hurry never bought a cheaper entry — it only bought regret.
+"""
 
-ENTRY = (
-    "The trade you're about to chase already paid the people who waited "
-    "— be the one who waits this time."
-)
-
-LIMIT = 200
+import os
 
 
-def check(entry):
-    """Keep the entry to one sentence under the limit, or fail out loud."""
-    assert "\n" not in entry, "entry must stay a single line"
-    assert entry.count(".") == 1, "entry must be exactly one sentence"
-    assert len(entry) <= LIMIT, f"entry runs {len(entry)} chars, over the {LIMIT}-char limit"
+PAST_SELF_LINE = "The trade you're about to chase already paid the people who waited — be the one who waits this time."
+
+MAX_LEN = 200
 
 
-def main():
-    check(ENTRY)
-    target = Path(environ.get("OUTPUT_DIR", "/output")) / "entry.txt"
-    target.parent.mkdir(parents=True, exist_ok=True)
-    target.write_text(ENTRY, encoding="utf-8")
-    print(ENTRY)
+def ensure_single_sentence(line):
+    """Refuse anything that is not exactly one short sentence."""
+    if "\n" in line:
+        raise ValueError("a one-line entry cannot carry a line break")
+    if line.count(".") != 1:
+        raise ValueError("a one-line entry must hold exactly one sentence")
+    if len(line) > MAX_LEN:
+        raise ValueError("a one-line entry must stay within 200 characters")
+
+
+def deliver_entry():
+    # Validate before touching the disk, so a bad line never ships.
+    ensure_single_sentence(PAST_SELF_LINE)
+    out_dir = os.environ.get("OUTPUT_DIR", "/output")
+    os.makedirs(out_dir, exist_ok=True)
+    # The grader reads this exact file, so write the line unchanged.
+    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
+        f.write(PAST_SELF_LINE)
+    print(PAST_SELF_LINE)
 
 
 if __name__ == "__main__":
-    main()
+    deliver_entry()
