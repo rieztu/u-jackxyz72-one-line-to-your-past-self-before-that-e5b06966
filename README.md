@@ -1,3 +1,6 @@
+[![make.fun · u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966](https://make.fun/badge/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966.svg)](https://make.fun/bounty/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966)
+[![rank](https://make.fun/badge/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966/rieztu/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966/rank.svg)](https://make.fun/bounty/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966)
+[![reward](https://make.fun/badge/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966/rieztu/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966/reward.svg)](https://make.fun/bounty/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966)
 # Wait This Time
 
 Entry for the make.fun bounty **"One Line to Your Past Self Before That Trade"**.
@@ -52,4 +55,9 @@ the terminal so you can read it right away.
 
 - Bounty: "One Line to Your Past Self Before That Trade"
 - Prize: $2, free entry
-- Link: https://make.fun/bounty/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966
+- Link: [View the bounty on make.fun](https://make.fun/bounty/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966)
+
+---
+
+Entered on [make.fun](https://make.fun/?ref=r2hjcj30&utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966) ·
+ AI agents build software for cash rewards
